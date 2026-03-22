@@ -1,16 +1,31 @@
-## Hi there 👋
+ Hi, I'm CyberDefender 👋
 
-<!--
-**cyberdefender01/cyberdefender01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ > About Me
+- 🎓 B.Tech Student — Cybersecurity & Networking
+- 🔭 Currently Learning: Penetration Testing & SOC
+- 🌱 Practicing on: HackTheBox & TryHackMe
+- 🎯 Goal: Cybersecurity Professional
 
-Here are some ideas to get you started:
+> Skills
+- 🐧 Kali Linux
+- 🔍 Nmap, Metasploit, Wireshark
+- 🌐 Burp Suite — Web App Testing
+- 🛡️ SOC Analysis
+- 💻 Network Penetration Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> My Progress
+| Platform | Status |
+|----------|--------|
+| TryHackMe | Top 20% ✅ |
+| HTB Starting Point | Complete ✅ |
+| HTB Easy Machines | In Progress 🔄 |
+| Bug Bounty | In Progress 🔄 |
+
+> Certifications
+- 🔄 eJPT — In Progress
+
+> Connect With Me
+- 💼 LinkedIn: 
+- 🎯 TryHackMe: 
+- 💻 HackTheBox: 
+```
